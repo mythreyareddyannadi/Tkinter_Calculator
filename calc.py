@@ -46,3 +46,5 @@ clear_button = tk.Button(root, text="C", width=5, height=2, bg="#ffa07a", fg="bl
 clear_button.grid(row=5, column=0, columnspan=4, sticky="we", padx=5, pady=5)
 
 root.mainloop()
+
+
